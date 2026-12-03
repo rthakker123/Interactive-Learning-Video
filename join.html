@@ -9,13 +9,22 @@
 <body>
 
     <div class="join-container">
-        <h1>Join a Lesson</h1>
-        <p>Enter the access code provided by your teacher.</p>
 
-        <input type="text" id="access-code" placeholder="Enter access code">
+        <h1>Interactive Learning</h1>
+        <p>Enter the access code provided by your teacher to join your lesson.</p>
+
+        <input
+            type="text"
+            id="access-code"
+            placeholder="Enter Access Code"
+            maxlength="6"
+            autocomplete="off"
+        >
+
         <button id="join-button">Join Lesson</button>
 
         <p id="message"></p>
+
     </div>
 
     <script src="join.js"></script>
