@@ -1,0 +1,53 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    text-align: center;
+}
+
+.lesson-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+#sessionContainer {
+    margin: 20px 0;
+}
+
+input {
+    padding: 12px;
+    font-size: 16px;
+    margin: 10px;
+    text-transform: uppercase;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #2463eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1749b5;
+}
+
+.video-container {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: black;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+#message {
+    margin: 15px;
+}
