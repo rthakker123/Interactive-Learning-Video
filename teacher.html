@@ -13,16 +13,21 @@
         <h1>Interactive Lesson</h1>
 
         <div id="videoUrlContainer"></div>
+       
         <div id="sessionContainer">
             <h2>Load a Lesson</h2>
 
-    <input type="text" id="access-code" placeholder="Enter Access Code">
+            <input type="text" id="access-code"
+                placeholder="Enter Access Code">
 
-    <input type="password" id="teacher-password" placeholder="Enter Teacher Password">
+            <input type="password" id="teacher-password"
+                placeholder="Enter Teacher Password">
 
-    <button id="load-button">Load Lesson</button>
+            <button id="load-button">Load Lesson</button>
         </div>
-        
+
+        <p id="message"></p>
+
         <div class="video-container">
             <iframe
                 id="interactive-video"
@@ -33,18 +38,15 @@
             </iframe>
         </div>
 
-
         <div id="questionTypeContainer"></div>
 
         <div id="questionsContainer"></div>
 
         <div id="websiteFeedbackContainer"></div>
-<!-- website feedback for "question added" popup -->
 
     </div>
 
     <script src="./resources/teacher.js"></script>
-<!-- Need to add matching Script -->
-  
+
 </body>
 </html>
